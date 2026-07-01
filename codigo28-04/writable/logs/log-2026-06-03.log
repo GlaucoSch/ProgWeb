@@ -1,0 +1,63 @@
+CRITICAL - 2026-06-03 00:11:13 --> Error: Class "App\Models\PedidoProdutoModel" not found
+[Method: POST, Route: api/checkout]
+in APPPATH\Controllers\Api\ApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Api\ApiController->checkout()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 00:15:07 --> Error: Class "App\Models\PedidoProdutoModel" not found
+[Method: POST, Route: api/checkout]
+in APPPATH\Controllers\Api\ApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Api\ApiController->checkout()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 00:15:37 --> Error: Class "App\Models\PedidoProdutoModel" not found
+[Method: POST, Route: api/checkout]
+in APPPATH\Controllers\Api\ApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Api\ApiController->checkout()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 00:17:12 --> Error: Class "App\Models\PedidoProdutoModel" not found
+[Method: POST, Route: api/checkout]
+in APPPATH\Controllers\Api\ApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Api\ApiController->checkout()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 00:17:37 --> Error: Class "App\Models\PedidoProdutoModel" not found
+[Method: POST, Route: api/checkout]
+in APPPATH\Controllers\Api\ApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Api\ApiController->checkout()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 00:17:57 --> Error: Class "App\Models\PedidoProdutoModel" not found
+[Method: POST, Route: api/checkout]
+in APPPATH\Controllers\Api\ApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Api\ApiController->checkout()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 00:18:30 --> Error: Class "App\Models\PedidoProdutoModel" not found
+[Method: POST, Route: api/checkout]
+in APPPATH\Controllers\Api\ApiController.php on line 55.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Api\ApiController->checkout()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
